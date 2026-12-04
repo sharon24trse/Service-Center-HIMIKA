@@ -1,0 +1,13 @@
+{
+  "name": "Service Center HIMIKA",
+  "short_name": "HIMIKA Center",
+  "description": "Sistem peminjaman dan inventaris alat elektronika HIMIKA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102b50",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
